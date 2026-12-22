@@ -4,7 +4,7 @@ GitHub Actions workflow to build optimized, custom official OpenWrt firmware ima
 
 ## Build Specifications
 - **Target Device:** Xiaomi Mi WiFi 3C (`ramips / mt76x8`)
-- **Base Version:** OpenWrt Stable Release (`25.12.6`)
+- **Base Version:** OpenWrt Stable Release (`25.12.7`)
 - **Included Packages:** LuCI web interface (`luci`, `luci-base`), SQM/QoS (`luci-app-sqm`), Wi-Fi support (`wpad-basic-mbedtls`, `iw`, `wifi-scripts`), PPPoE modules (`ppp`, `ppp-mod-pppoe`), and IPv6/DHCPv6 stack (`odhcp6c`, `odhcpd-ipv6only`).
 - **Optimizations:** Strictly tuned below the 7.7 MB (`7,733,248 bytes`) safe threshold for direct flashing from OEM stock firmware, with Wi-Fi enabled by default*.
 
