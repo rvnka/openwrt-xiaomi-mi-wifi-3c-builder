@@ -7,7 +7,7 @@ concurrency:
   group: openwrt-mi3c-build
   cancel-in-progress: false
 env:
-  OPENWRT_RELEASE: 25.12.6
+  OPENWRT_RELEASE: 25.12.7
   BOARD: ramips
   SUBTARGET: mt76x8
   PROFILE: xiaomi_miwifi-3c
